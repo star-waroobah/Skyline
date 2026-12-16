@@ -1,6 +1,6 @@
-// Skyline flight controller - first version
+// Skyline flight controller
 // MCU: STM32F722RET6 (Arduino framework / STM32duino)
-// What it does: checks the IMU and barometer respond, reads battery
+// Work: checks the IMU and barometer respond, reads battery
 // voltage, listens to the receiver, and holds all 4 motors OFF.
 // Flight control (PID) comes in build week.
 
@@ -8,7 +8,7 @@
 #include <SPI.h>
 #include <Wire.h>
 
-// ---- Pins (from my schematic) ----
+//Pins
 const int MOTOR_PINS[4] = {PA0, PA1, PA2, PA3};   // MOTOR1-4 to ESC
 const int VBAT_PIN = PC0;                          // battery sense (10k + 1k divider)
 const int IMU_CS = PA4;                            // ICM_CS in schematic
@@ -47,7 +47,7 @@ void setup() {
   pinMode(IMU_CS, OUTPUT);
   digitalWrite(IMU_CS, HIGH);
 
-  // Bus pins from my schematic
+  // Bus pins
   SPI.setSCLK(PA5);
   SPI.setMISO(PA6);
   SPI.setMOSI(PA7);
