@@ -24,7 +24,7 @@
 
 **15h**
 
-Nov 5-7: Skyline drone flight controller. Schematic
+Nov 5-7: Skyline drone flight controller. Schematic 
 
 I spent hours on this and honestly I'm tired. Skyline is a drone flight controller based on the Hack Club guide (https://blueprint.hackclub.com/starter-projects/flightcontroller), which is made for a rocket. So half the work was figuring out what a drone needs that a rocket doesn't.
  Turning a rocket into a drone
@@ -46,6 +46,7 @@ many more that i dont remember...
 
 ![Screenshot 2026-11-06 171636](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/ebf4af61cacd3374c0c25113ab99378bd0de5ff211f2765129d3b5b0c1dbb4a5.png)
 
+
 ![Screenshot 2026-11-06 200515](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/c1ec4b75257939d5cd34379b32f774aa44661dbde467bf5510d6653dffc65fd9.png)
 
 ![Screenshot 2026-11-07 141744](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/4dcaf50f398dfdb19bc510283d53ff6bcecf04add4d25d664a2d31934dac67b5.png)
@@ -60,6 +61,7 @@ many more that i dont remember...
 ![Screenshot 2026-11-07 161925](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/0c622f42a4f4ee54e73756cefd1a0f298f18b6683b487b457e737cf35e65b2cf.png)
 
 ![Screenshot 2026-11-07 161953](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/7aebd079393b36084925a5939157560cc7e90a200340977a89195a8f3d9c52b9.png)
+
 
 The power problem (the part I spent the longest on)
 This is where the rocket design and a drone really disagree.
@@ -88,6 +90,7 @@ assigned footprints to everything
 
 ![Screenshot 644](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/7e4643ee176563d43b8d9f072facc0468b690ab9fb64486e4aec467c17758806.png)
 
+
 After fixing all that, ERC finally showed 0 errors.
 
 ![Screenshot 640](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/45da96cc0ba55ad4927ce402da05dd000c2cdc314eb128b02214d32709060826.png)
@@ -108,7 +111,7 @@ Routing took way longer than I expected.
 Tracks blocked each other constantly. I'd be unable to reach a pad because another track was in the way, so I moved parts, rerouted, edited schematic and used vias to switch between front and back copper.
 USB-C confused me. I accidentally used differential pair routing and kept getting "Can't find a suitable starting point".
 Some STM32 pin assignments made routing awful. I went back to the schematic and changed net labels, then had to figure out how to update the PCB without losing the routing I'd already done.
-I mixed up saved versions of the project and thought I lost all my work a KiCad window saved over my organised layout, so I had to restore.
+I mixed up saved versions of the project and thought I lost all my work a KiCad window saved over my organised layout, so I had to restore. 
 
 ![Screenshot 2026-11-07 223911](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/a96a7f145360309174fec7e5bd032c0e4b445fc492072bfb5f4f572bb804c56a.png)
 
@@ -117,6 +120,7 @@ I mixed up saved versions of the project and thought I lost all my work a KiCad 
 ![Screenshot 2026-11-07 230056](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/2d167b5ab703cd0be82dac130a58968bd9cb54fdeb0fc43aff6c4576d0fa77cc.png)
 
 ![Screenshot 655](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/8adb1682c3650055415916b234b7c884ab8cc6cd81c6a9460c50d6047bbbb843.png)
+
 
 ![Screenshot 654](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/abe38e5f59dbdc20836cfd9b301db4ec4cace8e783ab5c372837132280e61435.png)
 
